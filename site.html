@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio - Raphaela Santana Silva</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: #836FFF;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background: linear-gradient(135deg, #5718cc, #1e3a8a);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+nav{
+    background:#0f172a;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#60a5fa;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+h2{
+    color:#1e3a8a;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.sobre{
+    text-align:center;
+}
+
+.projetos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.habilidades ul{
+    list-style:none;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.habilidades li{
+    background:#42055e;
+    color:white;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+.contato{
+    text-align:center;
+}
+
+.contato p{
+    margin:10px 0;
+}
+
+footer{
+    background:#4f1453;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Raphaela Santana Silva</h1>
+    <p>Estudante de Técnico em Informática | Desenvolvedora em Formação</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre Mim</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre" class="sobre">
+    <h2>Sobre Mim</h2>
+    <p>
+        Sou estudante de Técnico em Informática e apaixonada por tecnologia.
+        Meu objetivo é cursar Engenharia de Software e desenvolver projetos
+        inovadores que contribuam para a sociedade. Tenho experiência com
+        HTML, CSS, Python e desenvolvimento de projetos educacionais e de conscientização.
+    </p>
+</section>
+
+<section id="projetos">
+    <h2>Meus Projetos</h2>
+
+    <div class="projetos">
+
+        <div class="card">
+            <h3>Amazônia em Perigo</h3>
+            <p>
+                Site desenvolvido para conscientização sobre as queimadas na Amazônia.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Conscientização do Autismo</h3>
+            <p>
+                Projeto voltado para informar e conscientizar sobre o Transtorno do Espectro Autista.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>VigIA</h3>
+            <p>
+                Projeto focado em inovação tecnológica utilizando conceitos de Inteligência Artificial.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="habilidades" class="habilidades">
+    <h2>Habilidades</h2>
+
+    <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Python</li>
+        <li>Lógica de Programação</li>
+        <li>Banco de Dados</li>
+        <li>Git e GitHub</li>
+    </ul>
+</section>
+
+<section id="contato" class="contato">
+    <h2>Contato</h2>
+
+    <p>📧 105812024@eniac.edu.br</p>
+    
+</section>
+
+<footer>
+    <p>© 2026 - Raphaela Santana Silva | Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
